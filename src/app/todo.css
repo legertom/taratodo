@@ -1,0 +1,172 @@
+.input-field {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: var(--foreground);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-field-sm {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 0.7rem 1rem;
+  font-size: 0.875rem;
+  color: var(--foreground);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-field::placeholder,
+.input-field-sm::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.input-field:focus-visible,
+.input-field-sm:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.pill {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.9rem;
+  color: var(--muted);
+  background: transparent;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+.pill:hover {
+  border-color: var(--border-strong);
+  color: var(--foreground);
+}
+
+.pill-active {
+  background: var(--foreground);
+  color: var(--background);
+  border-color: var(--foreground);
+}
+
+.chip {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--chip);
+  padding: 0.35rem 1rem;
+  color: var(--foreground);
+}
+
+.button-primary {
+  border-radius: 1rem;
+  background: var(--accent);
+  color: var(--accent-foreground);
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px var(--accent-soft);
+}
+
+.button-primary:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.button-primary--sm {
+  padding: 0.35rem 1rem;
+  font-size: 0.75rem;
+}
+
+.button-outline {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.9rem;
+  color: var(--muted);
+  background: transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.button-outline:hover {
+  border-color: var(--border-strong);
+  color: var(--foreground);
+}
+
+.todo-card {
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.todo-card--completed {
+  background: var(--card);
+}
+
+.todo-card--dragover {
+  border-color: var(--accent);
+}
+
+.todo-card--dragging {
+  opacity: 0.7;
+}
+
+.todo-tag {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.6rem;
+  color: var(--muted);
+}
+
+.drag-handle {
+  display: flex;
+  height: 2.25rem;
+  width: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  color: var(--muted);
+  background: transparent;
+  font-size: 0.7rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.drag-handle:hover {
+  border-color: var(--foreground);
+  color: var(--foreground);
+}
+
+.drag-handle--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: var(--border);
+  color: var(--muted);
+}
+
+.empty-state {
+  border-radius: 1rem;
+  border: 1px dashed var(--border);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.edit-panel {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.75rem;
+  border-radius: 1rem;
+  background: var(--card);
+  padding: 1rem;
+}
